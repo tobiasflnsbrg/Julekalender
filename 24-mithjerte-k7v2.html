@@ -1,215 +1,160 @@
 <!DOCTYPE html>
 <html lang="da">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24. december ❤️</title>
 
-<title>24. december ❤️</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-<style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-family: Georgia, serif;
+            text-align: center;
+            color: white;
+            background: radial-gradient(circle at top, #c62828 0%, #8b0000 50%, #3e0000 100%);
+        }
 
-*{
-    box-sizing:border-box;
-}
+        .card {
+            width: 100%;
+            max-width: 800px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.10);
+            border: 2px solid rgba(255, 215, 0, 0.35);
+            border-radius: 30px;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.15),
+                        0 10px 40px rgba(0, 0, 0, 0.3);
+        }
 
-body{
-    margin:0;
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    padding:20px;
+        .back-button {
+            display: inline-block;
+            margin-bottom: 25px;
+            padding: 12px 20px;
+            color: #ffe082;
+            text-decoration: none;
+            border: 1px solid rgba(255, 215, 0, 0.4);
+            border-radius: 15px;
+            background: rgba(255, 215, 0, 0.15);
+        }
 
-    font-family:Georgia, serif;
-    text-align:center;
+        .back-button:hover,
+        .back-button:focus-visible {
+            background: rgba(255, 215, 0, 0.25);
+        }
 
-    color:white;
+        .heart {
+            font-size: 4rem;
+        }
 
-    background:
-    radial-gradient(circle at top,
-    #c62828 0%,
-    #8b0000 50%,
-    #3e0000 100%);
-}
+        h1, .subtitle {
+            color: #ffe082;
+        }
 
-.card{
+        .subtitle {
+            margin-bottom: 20px;
+        }
 
-    width:100%;
-    max-width:800px;
+        .photo-link {
+            display: block;
+            width: fit-content;
+            max-width: 100%;
+            margin: 0 auto;
+        }
 
-    background:
-    rgba(255,255,255,0.10);
+        .photo {
+            display: block;
+            width: 100%;
+            max-width: 350px;
+            height: auto;
+            border: 4px solid rgba(255, 215, 0, 0.4);
+            border-radius: 20px;
+        }
 
-    border:2px solid rgba(255,215,0,.35);
+        .photo-hint {
+            margin-top: 10px;
+            color: #ffe082;
+            font-size: 0.9rem;
+        }
 
-    border-radius:30px;
+        .message {
+            margin-top: 30px;
+            line-height: 1.9;
+            font-size: 1.2rem;
+        }
 
-    padding:40px;
+        .message p {
+            margin: 0 0 1.4em;
+        }
 
-    box-shadow:
-    0 0 20px rgba(255,215,0,.15),
-    0 10px 40px rgba(0,0,0,.3);
-}
+        .signature {
+            margin-top: 30px;
+            color: #ffe082;
+            font-style: italic;
+        }
 
-.back-button{
+        .footer {
+            margin-top: 30px;
+            font-size: 1.4rem;
+        }
 
-    display:inline-block;
+        @media (max-width: 480px) {
+            .card {
+                padding: 25px 18px;
+            }
 
-    margin-bottom:25px;
-
-    padding:12px 20px;
-
-    text-decoration:none;
-
-    color:#ffe082;
-
-    border:1px solid rgba(255,215,0,.4);
-
-    border-radius:15px;
-
-    background:rgba(255,215,0,.15);
-}
-
-.heart{
-
-    font-size:4rem;
-}
-
-h1{
-    color:#ffe082;
-}
-
-.subtitle{
-
-    color:#ffe082;
-
-    margin-bottom:20px;
-}
-
-.photo-placeholder{
-
-    max-width:350px;
-    margin:0 auto;
-
-    padding:40px 20px;
-
-    border-radius:20px;
-
-    border:4px solid rgba(255,215,0,.4);
-
-    color:#ffe082;
-
-    font-size:1.2rem;
-
-    background:rgba(255,255,255,.08);
-}
-
-.message{
-
-    margin-top:30px;
-
-    line-height:1.9;
-
-    font-size:1.2rem;
-}
-
-.signature{
-
-    margin-top:30px;
-
-    color:#ffe082;
-
-    font-style:italic;
-}
-
-.footer{
-
-    margin-top:30px;
-
-    font-size:1.4rem;
-}
-
-</style>
-
+            .message {
+                font-size: 1.05rem;
+            }
+        }
+    </style>
 </head>
 
 <body>
+    <main class="card">
+        <a href="index.html" class="back-button">
+            ⬅ Tilbage til julekalenderen
+        </a>
 
-<div class="card">
+        <div class="heart" aria-hidden="true">❤️</div>
 
-    <a href="index.html" class="back-button">
-        ⬅ Tilbage til julekalenderen
-    </a>
+        <div class="subtitle">🎄 Julen med dig 🎄</div>
 
-    <div class="heart">❤️</div>
+        <h1>24. december</h1>
 
-    <div class="subtitle">
-        🎄 Julen med Dig 🎄
-    </div>
+        <a class="photo-link" href="images/IMG_20181224_220501.jpg" target="_blank" rel="noopener noreferrer" aria-label="Åbn billedet fra vores første jul sammen i en ny fane">
+            <img
+                src="images/IMG_20181224_220501.jpg"
+                alt="Minde fra vores første jul sammen"
+                class="photo">
+        </a>
+        <div class="photo-hint">Tryk på billedet for at se det større ❤️</div>
 
-    <h1>
-        24. december
-    </h1>
+        <div class="message">
+            <p><strong>Min elskede hustru ❤️</strong></p>
 
-    <img
-        src="images/IMG_20181224_220501.jpg"
-        alt="Minde"
-        class="photo"
-        onclick="openImage()">
-    </div>
+            <p>Når jeg ser billedet fra vores første jul sammen, bliver jeg mindet om, hvor meget vi har delt siden.</p>
 
-    <div class="message">
+            <p>Dengang stod vi foran juletræet og smilede, og i dag er jeg stadig lige så glad for at stå ved din side.</p>
 
-        <strong>Min elskede hustru ❤️</strong>
+            <p>Tak for din kærlighed, dit smil og alle de små og store øjeblikke, vi har sammen. Du gør julen og livet varmere.</p>
 
-        <br><br>
+            <p>Rigtig glædelig juleaftensdag, min skat.<br>Jeg elsker dig ❤️🎄</p>
+        </div>
 
-        Når jeg ser billedet fra vores første jul sammen,
+        <div class="signature">
+            Min kærlighed ❤️<br>
+            Din Hausbauman
+        </div>
 
-        <br><br>
-
-        bliver jeg mindet om, hvor meget vi har delt siden.
-
-        <br><br>
-
-        Dengang stod vi foran juletræet og smilede,
-
-        <br><br>
-
-        og i dag er jeg stadig lige så glad for at stå ved din side.
-
-        <br><br>
-
-        Tak for din kærlighed,
-
-        <br><br>
-
-        dit smil og alle de små og store øjeblikke, vi har sammen.
-
-        <br><br>
-
-        Du gør julen og livet varmere.
-
-        <br><br>
-
-        Rigtig glædelig juleaftensdag, min skat.
-
-        <br><br>
-
-        Jeg elsker dig ❤️🎄
-
-    </div>
-
-    <div class="signature">
-        Min kærlighed❤️<br>
-        Din Hausbauman
-    </div>
-
-    <div class="footer">
-        🎄 ❤️ 🎁 ❤️ 🎄
-    </div>
-
-</div>
-
+        <div class="footer" aria-hidden="true">🎄 ❤️ 🎁 ❤️ 🎄</div>
+    </main>
 </body>
 </html>
